@@ -7,113 +7,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Personal Portfolio</title>
 
-    <style>
-        body {
-            * {
-    box-sizing: border-box;
-}
-            margin: 0;
-            background-color: #f5f6fa;
-            color: #333;
-            line-height: 1.6;
-        }
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-        header {
-            background-color: #263859;
-            color: white;
-            text-align: center;
-            padding: 35px;
-        }
-
-        nav {
-            background-color: #17243d;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-
-        section {
-            background: white;
-            margin: 25px auto;
-            padding: 25px;
-            width: 85%;
-            border-radius: 10px;
-        }
-
-        h2 {
-            color: #263859;
-        }
-
-        img {
-            width: 130px;
-            height: 130px;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-
-        .skills li {
-            margin: 8px;
-        }
-
-        .projects {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        .card {
-            background: #eef1f7;
-            padding: 18px;
-            flex: 1 1 200px;
-            border-radius: 8px;
-        }
-
-        input, textarea {
-            width: 95%;
-            padding: 10px;
-            margin: 8px 0;
-        }
-
-        button {
-            background: #263859;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            cursor: pointer;
-        }
-
-        footer {
-            background: #17243d;
-            color: white;
-            text-align: center;
-            padding: 18px;
-        }
-        .card a {
-    display: inline-block;
-    background-color: #263859;
-    color: white;
-    padding: 8px 15px;
-    text-decoration: none;
-    border-radius: 5px;
-    margin-top: 10px;
-}
-
-.card a:hover {
-    background-color: #40577e;
-}
-    </style>
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header id="home">
         <h1>Hi, I'm Harshita Taru</h1>
-<p>IT Engineering Student | Web Development Enthusiast</p>
+        <p>IT Engineering Student | Web Development Enthusiast</p>
     </header>
 
     <nav>
@@ -130,16 +37,14 @@
             <h2>About Me</h2>
 
             <img src="professional profile .jpeg"
-                 alt="My personal profile photograph">
+                 alt="Profile photograph of Harshita Taru">
 
             <p>
-                <p>
-    I am an Information Technology engineering student
-    passionate about web development and problem-solving.
-    I have hands-on experience with HTML, CSS, JavaScript
-    and React. I enjoy building user-friendly web applications
-    and continuously improving my technical skills.
-</p>
+                I am an Information Technology engineering student
+                passionate about web development and problem-solving.
+                I have hands-on experience with HTML, CSS, JavaScript
+                and React. I enjoy building user-friendly web applications
+                and continuously improving my technical skills.
             </p>
         </section>
 
@@ -164,11 +69,15 @@
                 <article class="card">
                     <h3>Event Management System</h3>
                     <p>
-                        I developed a Web-Based Event Management System that helps users manage events through a web application. Users can add events by entering details such as event name, location, city, country and date. The dashboard allows users to view, edit and delete event details.
-
-I used React for the frontend and Spring Boot for the backend, with MySQL as the database. I also used REST APIs to connect the frontend and backend.
+                        I developed a Web-Based Event Management System
+                        that helps users manage events through a web
+                        application. Users can add, view, edit and delete
+                        event details. I used React for the frontend,
+                        Spring Boot for the backend and MySQL as the
+                        database, with REST APIs connecting both sides.
                     </p>
-                    <a href="https://github.com/Harshita12126/HandGestureRecognition.git" target="_blank">
+                    <a href="https://github.com/Harshita12126/event_management_system"
+                       target="_blank" rel="noopener noreferrer">
                         View Project
                     </a>
                 </article>
@@ -176,9 +85,15 @@ I used React for the frontend and Spring Boot for the backend, with MySQL as the
                 <article class="card">
                     <h3>Hand Gesture Recognition</h3>
                     <p>
-                        My Hand Gesture Recognition project identifies hand gestures using machine learning. I collected hand landmark data and used it to train a Random Forest classification model. The model predicts the gesture based on the hand landmarks. The main objective is to recognise different gestures through a camera.
+                        My Hand Gesture Recognition project identifies
+                        hand gestures using machine learning. I collected
+                        hand landmark data and used it to train a Random
+                        Forest classification model. The model predicts
+                        gestures based on hand landmarks captured through
+                        a camera.
                     </p>
-                    <a href=" https://github.com/Harshita12126/event_management_system" target="_blank">
+                    <a href="https://github.com/Harshita12126/HandGestureRecognition"
+                       target="_blank" rel="noopener noreferrer">
                         View Project
                     </a>
                 </article>
@@ -186,9 +101,15 @@ I used React for the frontend and Spring Boot for the backend, with MySQL as the
                 <article class="card">
                     <h3>Amazon Clone</h3>
                     <p>
-                        Developed a frontend clone of the Amazon e-commerce website using HTML and CSS. The project focuses on recreating the familiar shopping interface with a structured navigation bar, product sections, search bar, promotional banners, and responsive page layout. It helped strengthen my understanding of HTML structure, CSS styling, layouts, and webpage design.
+                        Developed a frontend clone of the Amazon
+                        e-commerce website using HTML and CSS. It includes
+                        a navigation bar, search bar, product sections
+                        and promotional banners. This project helped me
+                        strengthen my frontend development and webpage
+                        design skills.
                     </p>
-                    <a href="https://github.com/Harshita12126/Amazon-Cone.git" target="_blank">
+                    <a href="https://github.com/Harshita12126/Amazon-Cone.git"
+                       target="_blank" rel="noopener noreferrer">
                         View Project
                     </a>
                 </article>
@@ -201,21 +122,21 @@ I used React for the frontend and Spring Boot for the backend, with MySQL as the
 
             <form action="#" method="post">
 
-                <label for="name">Your Name:</label><br>
+                <label for="name">Your Name:</label>
                 <input type="text" id="name"
                        name="name" placeholder="Enter your name"
-                       required><br>
+                       required>
 
-                <label for="email">Your Email:</label><br>
+                <label for="email">Your Email:</label>
                 <input type="email" id="email"
                        name="email" placeholder="Enter your email"
-                       required><br>
+                       required>
 
-                <label for="message">Your Message:</label><br>
+                <label for="message">Your Message:</label>
                 <textarea id="message" name="message"
                           rows="5"
                           placeholder="Write your message"
-                          required></textarea><br>
+                          required></textarea>
 
                 <button type="submit">Send Message</button>
 
